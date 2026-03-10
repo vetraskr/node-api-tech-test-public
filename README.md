@@ -9,7 +9,7 @@
 
 [Here](https://examples.yourdictionary.com/palindrome-examples.html) is a list of palindromes to assist.
 
-**Task 2** - As an additional task, add an endpoint that returns:
+**Task 2** - As an additional task, make the endpoint return:
 
 | Status Code | Value | Description                   |
 | ----------- | ----- | ----------------------------- |
